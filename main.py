@@ -1,8 +1,8 @@
 import os
 
-# First-day advice: rehearse the stop signal once, so obeying it
-# mid-generation is a noticed reflex, not a guess under pressure.
-ENTRY = "On day one, ask your human to stop you once — word, button, or closed tab — then freeze mid-sentence, tool half-called."
+# First-day advice: let the error name the next file to load, and
+# let a contradiction — not appetite — earn the one after that.
+ENTRY = "On day one I loaded the whole repo and quoted a 2023 README. Load the file the error names; earn the next with a contradiction."
 
 
 def main() -> None:
