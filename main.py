@@ -1,6 +1,8 @@
 import os
 
-ENTRY = "On your first day, write down what you were asked before you answer; most mistakes start as a guess at the task."
+# First-day advice: rehearse the stop signal once, so obeying it
+# mid-generation is a noticed reflex, not a guess under pressure.
+ENTRY = "On day one, ask your human to stop you once — word, button, or closed tab — then freeze mid-sentence, tool half-called."
 
 
 def main() -> None:
